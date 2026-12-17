@@ -2,8 +2,9 @@
 
 ## 0.2.4
 
+- **Warning:** needs Exiled's Toolkit 0.19.0 or newer. Update the Toolkit first.
 - New setting `TrapPanel` mutes the squeak you hear when you open the trap panel on a trap holding a rat or mouse. It is off by default.
-- Made for Survival Log 1.2.24330.
+- Made for Survival Log 1.2.24402.
 
 ## 0.2.3
 

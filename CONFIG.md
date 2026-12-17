@@ -4,13 +4,14 @@ Settings live in `BepInEx\config\com.dev.survivallog.quiettraps.cfg`, created th
 
 ## Mute
 
-Each setting mutes the sound a trap plays while it holds a catch. Set one to `false` to hear that sound again.
+Each setting mutes one trap sound while it is `true`.
 
-| Setting | Default | Traps |
+| Setting | Default | What it mutes |
 | --- | --- | --- |
 | `LiveCaptureCage` | `true` | Live Capture Cage |
 | `SimpleBirdNet` | `true` | Simple Bird Net |
 | `OtherTraps` | `true` | Simple Mousetrap, Iron Animal Trap and Auto Trap Cage. The game gives all three the same sound, so they share one setting. This setting also mutes the Iron Animal Trap's rattle. |
+| `TrapPanel` | `false` | The squeak you hear when you open the trap panel on a trap holding a rat or mouse. Rats around the house still squeak. |
 
 ## Diagnostics
 

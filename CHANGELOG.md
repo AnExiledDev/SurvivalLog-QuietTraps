@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4
+
+- Made for Survival Log 1.2.24330.
+- New setting `TrapPanel` mutes the squeak you hear when you open the trap panel on a trap holding a rat or mouse. It is off by default.
+
 ## 0.2.3
 
 - Clearer wording in the settings.

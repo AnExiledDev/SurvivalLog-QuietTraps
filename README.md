@@ -8,7 +8,8 @@ When a trap in Survival Log catches prey, it keeps playing a sound until you col
 
 - **Catch sounds muted**: by default, every trap's catch sound is muted, including the Iron Animal Trap's rattle.
 - **One setting per sound**: each catch sound has its own setting, so you can keep the ones you want to hear.
-- **Other sounds still play**: the mod only mutes the three catch sounds and the Iron Animal Trap's rattle.
+- **Trap panel squeak**: opening the trap panel on a trap that holds a rat or mouse plays a squeak. Turn on `TrapPanel` to mute it. It is off by default, and rats around the house still squeak.
+- **Other sounds still play**: the mod only mutes the sounds listed here.
 - **Sound log**: if a trap sound still plays, turn on `LogSounds` and the mod lists the sounds that play in a log file.
 
 The game has five traps but only three catch sounds. The Live Capture Cage and the Simple Bird Net each have their own sound. The Simple Mousetrap, the Iron Animal Trap and the Auto Trap Cage share one, so one setting mutes all three. The Iron Animal Trap also rattles while it holds a catch, and the same setting mutes the rattle.
@@ -17,7 +18,7 @@ Quiet Traps only changes what you hear. It adds nothing to your save and does no
 
 ## Requirements
 
-- Survival Log 1.1.21671. Built for this version, so a game update can break it until the mod is updated.
+- Survival Log 1.2.24330. Built for this version, so a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Quiet Traps does not load without it. It also lets settings you change on the Mod Manager's Mods screen apply without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -42,7 +43,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.quiettraps.cfg`, created th
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Quiet Traps 0.2.3 started`, followed by lines starting with `hooked`. A line starting with `could not hook` means part of the mod does not work on this game version.
+Check `BepInEx\LogOutput.log` for `===== Quiet Traps 0.2.4 started`, followed by lines starting with `hooked`. A line starting with `could not hook` means part of the mod does not work on this game version.
 
 ## Known issues
 

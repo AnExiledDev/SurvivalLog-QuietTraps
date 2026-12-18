@@ -8,7 +8,7 @@ When a trap in Survival Log catches prey, it keeps playing a sound until you col
 
 - **Catch sounds muted**: by default, every trap's catch sound is muted, including the Iron Animal Trap's rattle.
 - **One setting per sound**: each catch sound has its own setting, so you can keep the ones you want to hear.
-- **Trap panel squeak**: opening the trap panel on a trap that holds a rat or mouse plays a squeak. Turn on `TrapPanel` to mute it. It is off by default, and rats around the house still squeak.
+- **Trap panel squeak**: opening the trap panel on a trap that holds a rat or mouse plays a squeak, and so does taking the rat or mouse out. Turn on `TrapPanel` to mute both. It is off by default, and rats around the house still squeak.
 - **Other sounds still play**: the mod only mutes the sounds listed here.
 - **Sound log**: if a trap sound still plays, turn on `LogSounds` and the mod lists the sounds that play in a log file.
 

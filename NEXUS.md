@@ -10,7 +10,7 @@ When a trap catches prey, it keeps making noise until you collect the catch. Wit
 [list]
 [*][b]Catch sounds muted[/b]: by default, every trap's catch sound is muted, including the Iron Animal Trap's rattle.[/*]
 [*][b]One setting per sound[/b]: each catch sound has its own setting, so you can keep the ones you want to hear.[/*]
-[*][b]Trap panel squeak[/b]: opening the trap panel on a trap that holds a rat or mouse plays a squeak. Turn on [font=Courier New]TrapPanel[/font] to mute it. It is off by default, and rats around the house still squeak.[/*]
+[*][b]Trap panel squeak[/b]: opening the trap panel on a trap that holds a rat or mouse plays a squeak, and so does taking the rat or mouse out. Turn on [font=Courier New]TrapPanel[/font] to mute both. It is off by default, and rats around the house still squeak.[/*]
 [*][b]Other sounds still play[/b]: the mod only mutes the sounds listed here.[/*]
 [/list]
 The game has five traps but only three catch sounds. The Live Capture Cage and the Simple Bird Net each have their own sound. The Simple Mousetrap, the Iron Animal Trap and the Auto Trap Cage share one, so one setting mutes all three. The Iron Animal Trap also rattles while it holds a catch, and the same setting mutes the rattle.
@@ -64,7 +64,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-QuietTrap
 [list]
 [*][b]捕获声音静音[/b]：所有陷阱的捕获声音默认都会被静音，包括「铁制捕兽夹」的哐啷声。[/*]
 [*][b]每种声音单独设置[/b]：每种捕获声音都有单独的设置，想听的可以保留。[/*]
-[*][b]陷阱面板吱吱声[/b]：打开装着老鼠的陷阱面板时会听到吱吱声。打开 [font=Courier New]TrapPanel[/font] 即可静音。它默认关闭，家里其他老鼠的叫声照常播放。[/*]
+[*][b]陷阱面板吱吱声[/b]：打开装着老鼠的陷阱面板时会听到吱吱声，把老鼠取出时也会。打开 [font=Courier New]TrapPanel[/font] 即可都静音。它默认关闭，家里其他老鼠的叫声照常播放。[/*]
 [*][b]其他声音照常[/b]：模组只静音上面列出的声音。[/*]
 [/list]
 游戏里有五种陷阱，但只有三种捕获声音。「活捉笼」和「简易捕鸟网」各有自己的声音。「简易捕鼠夹」、「铁制捕兽夹」和「自动诱捕笼」共用一个声音，所以一项设置就能把这三种都静音。「铁制捕兽夹」捕获猎物后还会发出哐啷声，同一项设置也会把它静音。

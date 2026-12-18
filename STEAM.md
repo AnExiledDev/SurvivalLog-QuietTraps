@@ -21,7 +21,7 @@ When a trap catches prey, it keeps making noise until you collect the catch. Wit
 [list]
 [*][b]Catch sounds muted:[/b] Every trap's catch sound is muted by default, including the Iron Animal Trap's rattle.[/*]
 [*][b]One setting per sound:[/b] Keep the catch sounds you want to hear.[/*]
-[*][b]Trap panel squeak:[/b] Turn on TrapPanel to mute the squeak when you open the trap panel on a trap holding a rat or mouse. Off by default.[/*]
+[*][b]Trap panel squeak:[/b] Turn on TrapPanel to mute the squeak when you open the trap panel on a trap holding a rat or mouse, and when you take it out. Off by default.[/*]
 [*][b]Other sounds still play:[/b] The mod only mutes the sounds listed here.[/*]
 [/list]
 
@@ -51,7 +51,7 @@ For bugs, send BepInEx\LogOutput.log and, if you turned on LogSounds, BepInEx\qu
 [list]
 [*][b]捕获声音静音：[/b]所有陷阱的捕获声音默认都会被静音，包括「铁制捕兽夹」的哐啷声。[/*]
 [*][b]每种声音单独设置：[/b]想听的捕获声音可以保留。[/*]
-[*][b]陷阱面板吱吱声：[/b]打开 TrapPanel，打开装着老鼠的陷阱面板时就不会听到吱吱声。默认关闭。[/*]
+[*][b]陷阱面板吱吱声：[/b]打开 TrapPanel，打开装着老鼠的陷阱面板时和把老鼠取出时就不会听到吱吱声。默认关闭。[/*]
 [*][b]其他声音照常：[/b]模组只静音上面列出的声音。[/*]
 [/list]
 

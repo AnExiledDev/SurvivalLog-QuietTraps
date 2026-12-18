@@ -11,7 +11,7 @@ Each setting mutes one trap sound while it is `true`.
 | `LiveCaptureCage` | `true` | Live Capture Cage |
 | `SimpleBirdNet` | `true` | Simple Bird Net |
 | `OtherTraps` | `true` | Simple Mousetrap, Iron Animal Trap and Auto Trap Cage. The game gives all three the same sound, so they share one setting. This setting also mutes the Iron Animal Trap's rattle. |
-| `TrapPanel` | `false` | The squeak you hear when you open the trap panel on a trap holding a rat or mouse. Rats around the house still squeak. |
+| `TrapPanel` | `false` | The squeak you hear when you open the trap panel on a trap holding a rat or mouse, and when you take the rat or mouse out. Rats around the house still squeak. |
 
 ## Diagnostics
 

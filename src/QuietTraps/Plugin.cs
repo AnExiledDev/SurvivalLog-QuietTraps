@@ -15,7 +15,7 @@ namespace QuietTraps;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.quiettraps";
-    private const string Version = "0.2.4";
+    private const string Version = "0.2.5";
 
     /// <summary>The sound log keeps earlier game starts, so past 1 MB the file is moved aside and started again.</summary>
     private const long MaxLogBytes = 1024 * 1024;

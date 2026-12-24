@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "language": "ja-JP",
+  "name": "日本語",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "QuietTraps.about.Name": {
+      "en": "Quiet Traps",
+      "zh": "安静陷阱",
+      "text": "Quiet Traps"
+    },
+    "QuietTraps.about.Description": {
+      "en": "Mutes the sound a trap keeps playing once it has caught something. Every other sound plays as normal.",
+      "zh": "静音陷阱捕获猎物后持续发出的声音，其他声音照常播放。",
+      "text": "罠に獲物がかかったあと鳴り続ける音をミュートします。ほかの音はすべて通常どおり鳴ります。"
+    },
+    "QuietTraps.config.Diagnostics.LogSounds": {
+      "en": "When true, the first three times each sound plays are written to BepInEx\\quiet-traps.log with the time. Sounds this mod muted are marked (muted). Turn it on to find a trap sound that still plays.",
+      "zh": "设为 true 时，每个声音的前三次播放会连同时间写入 BepInEx\\quiet-traps.log，被本模组静音的声音会标注 (muted)。如果有陷阱声音仍在播放，可以打开它来查找。",
+      "text": "trueにすると、それぞれの音について最初の3回の再生を、時刻と一緒にBepInEx\\quiet-traps.logに記録します。このMODがミュートした音には(muted)と付きます。まだ鳴っている罠の音を探すときにオンにしてください。"
+    },
+    "QuietTraps.config.Mute.LiveCaptureCage": {
+      "en": "When true, the sound the Live Capture Cage makes while it holds a catch is muted. Every other trap sound still plays.",
+      "zh": "设为 true 时，「活捉笼」捕获猎物后发出的声音会被静音。其他陷阱声音照常播放。",
+      "text": "trueにすると、生け捕りケージに獲物がかかっている間の音をミュートします。ほかの罠の音はすべてそのまま鳴ります。"
+    },
+    "QuietTraps.config.Mute.SimpleBirdNet": {
+      "en": "When true, the sound the Simple Bird Net makes while it holds a catch is muted. Every other trap sound still plays.",
+      "zh": "设为 true 时，「简易捕鸟网」捕获猎物后发出的声音会被静音。其他陷阱声音照常播放。",
+      "text": "trueにすると、簡易鳥網に獲物がかかっている間の音をミュートします。ほかの罠の音はすべてそのまま鳴ります。"
+    },
+    "QuietTraps.config.Mute.OtherTraps": {
+      "en": "When true, the sound the Simple Mousetrap, Iron Animal Trap and Auto Trap Cage make while they hold a catch is muted, along with the Iron Animal Trap's rattle. The game gives all three traps the same sound, so one setting covers them. Every other trap sound still plays.",
+      "zh": "设为 true 时，「简易捕鼠夹」、「铁制捕兽夹」和「自动诱捕笼」捕获猎物后发出的声音会被静音，「铁制捕兽夹」的哐啷声也会被静音。游戏里这三种陷阱用的是同一个声音，所以共用这一项设置。其他陷阱声音照常播放。",
+      "text": "trueにすると、簡易ネズミ捕り、鉄製の動物罠、自動捕獲ケージに獲物がかかっている間の音をミュートします。鉄製の動物罠のガチャガチャという音もミュートします。ゲームでは3つとも同じ音なので、1つの設定でまとめて切り替わります。ほかの罠の音はすべてそのまま鳴ります。"
+    },
+    "QuietTraps.config.Mute.TrapPanel": {
+      "en": "When true, the squeak you hear when you open the trap panel on a trap holding a rat or mouse is muted, and so is the squeak when you take the rat or mouse out. Rats around the house still squeak.",
+      "zh": "设为 true 时，打开装着老鼠的陷阱面板时听到的吱吱声会被静音，把老鼠取出时的吱吱声也会被静音。家里其他老鼠的叫声照常播放。",
+      "text": "trueにすると、ネズミがかかった罠のパネルを開いたときの鳴き声と、そのネズミを取り出すときの鳴き声をミュートします。家の中にいるネズミの鳴き声はそのまま聞こえます。"
+    }
+  }
+}

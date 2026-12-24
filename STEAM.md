@@ -5,7 +5,7 @@ Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
 [img]https://sldb.core-directive.com/media/steam/save/1-save-safe.png?v=2[/img]
-[img]https://sldb.core-directive.com/media/steam/languages.png?v=1[/img]
+[img]https://sldb.core-directive.com/media/steam/languages-6.png?v=1[/img]
 [url=https://sldb.core-directive.com/mods/quiet-traps/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français[/url]
 
 [h2]Before you subscribe[/h2]
@@ -14,7 +14,7 @@ Description (Steam BBCode):
 [*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.19.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Mod Manager also lets you change the settings in game.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] installs this mod when you subscribe and removes it when you unsubscribe.[/*]
-[*]Made for Survival Log 1.2.24402. A game update can break it until the mod is updated.[/*]
+[*]Made for Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [/list]
 
 When a trap catches prey, it keeps making noise until you collect the catch. With a few traps set, it gets loud. Quiet Traps mutes that sound. Setting, moving, checking and removing a trap still sound as usual.
@@ -25,6 +25,7 @@ When a trap catches prey, it keeps making noise until you collect the catch. Wit
 [*][b]One setting per sound:[/b] Keep the catch sounds you want to hear.[/*]
 [*][b]Trap panel squeak:[/b] Turn on TrapPanel to mute the squeak when you open the trap panel on a trap holding a rat or mouse, and when you take it out. Off by default.[/*]
 [*][b]Other sounds still play:[/b] The mod only mutes the sounds listed here.[/*]
+[*][b]Settings in six languages[/b] on Mod Manager's Mods screen: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [h2]What it touches[/h2]
@@ -44,7 +45,7 @@ For bugs, send BepInEx\LogOutput.log and, if you turned on LogSounds, BepInEx\qu
 [*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.19.0 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。Mod Manager 还可以让你在游戏里修改设置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 会在你订阅时自动安装本模组，取消订阅时自动移除。[/*]
-[*]适用于 Survival Log 1.2.24402。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]适用于 Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 陷阱捕获猎物后，会一直发出声音，直到你把猎物取走。放了几个陷阱，声音就叠在一起，很吵。Quiet Traps 会把这个声音静音。放置、移动、查看和拆除陷阱的声音照旧。
@@ -55,6 +56,7 @@ For bugs, send BepInEx\LogOutput.log and, if you turned on LogSounds, BepInEx\qu
 [*][b]每种声音单独设置：[/b]想听的捕获声音可以保留。[/*]
 [*][b]陷阱面板吱吱声：[/b]打开 TrapPanel，打开装着老鼠的陷阱面板时和把老鼠取出时就不会听到吱吱声。默认关闭。[/*]
 [*][b]其他声音照常：[/b]模组只静音上面列出的声音。[/*]
+[*][b]设置有六种语言，[/b]在 Mod Manager 的「模组」界面显示：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
 [/list]
 
 [h2]会用到什么[/h2]

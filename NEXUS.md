@@ -17,7 +17,7 @@ The game has five traps but only three catch sounds. The Live Capture Cage and t
 
 Quiet Traps only changes what you hear. It adds nothing to your save and does not edit game files. You can remove it at any time.
 
-Works in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
+Works in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [size=5]Known issues[/size]
 None known. If a trap sound still plays, turn on [font=Courier New]LogSounds[/font] in the config and start the game. Then look in [font=Courier New]BepInEx\quiet-traps.log[/font] for a sound with [font=Courier New]xianjing[/font] in its name that is not marked [font=Courier New](muted)[/font], and send that line on Discord.
@@ -71,7 +71,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-QuietTrap
 
 Quiet Traps 只改变你听到的声音，不会往存档里添加任何内容，也不会修改游戏文件，随时可以移除。
 
-支持英文和中文。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
+支持英文和中文。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本（西班牙文需要 0.53.1）。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 目前没有。如果仍能听到某个陷阱声音，在配置中打开 [font=Courier New]LogSounds[/font] 并启动游戏，然后在 [font=Courier New]BepInEx\quiet-traps.log[/font] 中找到名称含 [font=Courier New]xianjing[/font] 且没有标注 [font=Courier New](muted)[/font] 的声音，把那一行发到 Discord。
